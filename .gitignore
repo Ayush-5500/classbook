@@ -1,0 +1,8 @@
+# Your signing key: never upload it
+signing-key/
+*.pem
+*.der
+# Build output
+out/
+*.apk
+__pycache__/
